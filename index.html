@@ -14,8 +14,8 @@
 <meta name="twitter:image" content="https://notlikeryo.vercel.app/a/og-bw.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@notlikeryo_">
-<link rel="icon" href="a/icon.png?v=2">
-<link rel="apple-touch-icon" href="a/icon.png?v=2">
+<link rel="icon" href="a/icon.png?v=3">
+<link rel="apple-touch-icon" href="a/icon.png?v=3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -278,7 +278,7 @@ footer{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:60px 4
 </head>
 <body>
 <header class="nav" id="nav"><div class="in">
-  <a class="logo" href="#top"><img src="a/ryo.webp?v=2" alt="">RYO</a>
+  <a class="logo" href="#top"><img src="a/ryo.webp?v=3" alt="">RYO</a>
   <nav><a href="#about">About</a><a href="#writing">Writing</a><a href="#experience">Experience</a><a href="#services">Services</a></nav>
   <a class="btn btn-g" href="https://t.me/notlikeryo" target="_blank" rel="noopener">Telegram</a>
   <a class="btn btn-w" href="#contact">Work with me</a>
@@ -296,7 +296,7 @@ footer{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:60px 4
     <div class="frame" id="frame">
       <div class="ws">
         <aside class="ws-side" id="side">
-          <div class="ws-me"><img src="a/ryo.webp?v=2" alt=""><div><b>RYO</b><span>@notlikeryo_</span></div></div>
+          <div class="ws-me"><img src="a/ryo.webp?v=3" alt=""><div><b>RYO</b><span>@notlikeryo_</span></div></div>
         </aside>
         <div class="ws-list"><div class="hd"><b id="lhd">Writing</b><span id="lct"></span></div><div class="sr"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="5"/><path d="M11 11l3 3"/></svg>Search the portfolio</div><div class="ws-items" id="items"></div></div>
         <div class="ws-view" id="view"></div>
@@ -310,7 +310,7 @@ footer{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:60px 4
 
 <section class="sec" id="about"><div class="wrap about">
   <div class="rv"><span class="k">About</span><h2>Writer first. <em>Operator when the work needs execution.</em></h2>
-    <div class="pf"><img src="a/ryo.webp?v=2" alt="RYO"><div><b>RYO</b><span>Web3 content writer &amp; project manager</span><br><a href="https://x.com/notlikeryo_" target="_blank" rel="noopener">@notlikeryo_ ↗</a></div></div></div>
+    <div class="pf"><img src="a/ryo.webp?v=3" alt="RYO"><div><b>RYO</b><span>Web3 content writer &amp; project manager</span><br><a href="https://x.com/notlikeryo_" target="_blank" rel="noopener">@notlikeryo_ ↗</a></div></div></div>
   <div class="txt rv d1">
     <p>I'm RYO, a Web3 content writer and project manager with <b>3 years in crypto</b>. I turn complex protocols, products and market narratives into <b>clear, engaging stories</b>, and I support teams with the coordination it takes to move ideas forward.</p>
     <div class="stats"><div class="stat"><b><span data-to="3">0</span><em>+</em></b><span>Years in Web3</span></div><div class="stat"><b><span data-to="4">0</span></b><span>Teams worked with</span></div><div class="stat"><b><span data-to="8">0</span></b><span>Things I do well</span></div></div>
@@ -403,11 +403,11 @@ const nav=$('#nav');const ns=()=>nav.classList.toggle('solid',scrollY>30);addEve
 
 /* WORKSPACE */
 const GROUPS=[
- {k:'writing',n:'Writing',items:WRITING.map(w=>({t:w.t,meta:'X post',p:w.d,lb:w.k.split(' · ')[1],view:()=>`<div class="vh"><img src="a/ryo.webp?v=2" alt=""><div><b>RYO</b><span>${esc(w.k)}</span></div><div class="act"><button data-tw="${w.id}">Read here</button><a href="https://x.com/notlikeryo_/status/${w.id}" target="_blank" rel="noopener">X ↗</a></div></div><div class="vcov"><img src="a/${w.img}.webp" alt=""></div><h3>${esc(w.t)}</h3><div class="bd"><p>${esc(w.d)}</p>${w.body.map(b=>`<p>${esc(b)}</p>`).join('')}</div><div class="chipr">${w.tags.map(t=>`<span>${t}</span>`).join('')}</div>`}))},
- {k:'experience',n:'Experience',items:XP.map(x=>({t:x.t,meta:x.r,p:x.d,lb:x.r,view:()=>`<div class="vh"><img src="a/ryo.webp?v=2" alt=""><div><b>${esc(x.t)}</b><span>${esc(x.r)}</span></div>${x.posts?`<div class="act"><button data-tw="${x.posts[0].id}">Read here</button></div>`:''}</div>${x.posts?`<div class="vcov"><img src="a/${x.posts[x.posts[0].art?1:0].img}.webp" alt=""></div>`:''}<h3>${esc(x.r)}</h3><div class="bd"><p>${esc(x.d)}</p></div><div class="chipr"><span>${x.r.includes('Growth')?'Growth':x.r.includes('Content')?'Content':'Community'}</span><span>Coordination</span></div>`}))},
- {k:'services',n:'Services',items:SVC.map(s=>({t:s[0],meta:'Service',p:s[3]||'Part of how I help Web3 teams go from idea to execution.',lb:'Available',view:()=>`<div class="vh"><img src="a/ryo.webp?v=2" alt=""><div><b>${esc(s[0])}</b><span>What I do</span></div><div class="act"><a href="#contact">Hire for this</a></div></div><h3>${esc(s[0])}</h3><div class="bd"><p>${esc(s[3]||'Part of how I help Web3 teams go from idea to execution: content with context, execution with structure.')}</p></div>`}))},
- {k:'feedback',n:'Feedback',items:[{t:'Sebro · Toby Network',meta:'13 Mar 2025',p:'Great job managing the community, keep it up!',lb:'Client note',view:()=>`<div class="vh"><img src="a/ryo.webp?v=2" alt=""><div><b>Sebro · Toby Network</b><span>Client note</span></div></div><h3>“Great job managing the community, keep it up!”</h3><div class="fb"><img src="a/feedback.webp" alt="Discord message from Sebro"></div>`}]},
- {k:'contact',n:'Contact',items:[{t:'Email',meta:'Best for briefs',p:'notlikeshinaayo@gmail.com',lb:'Open for work',view:()=>`<div class="vh"><img src="a/ryo.webp?v=2" alt=""><div><b>Contact RYO</b><span>Open for work</span></div></div><h3>Let's build something worth talking about.</h3><div class="bd"><p>Email: notlikeshinaayo@gmail.com</p><p>Telegram: @notlikeryo</p><p>X: @notlikeryo_</p></div><div class="chipr"><a class="btn btn-w" style="height:38px;font-size:13.5px" href="mailto:notlikeshinaayo@gmail.com">Send an email</a></div>`},{t:'Telegram',meta:'@notlikeryo',p:'Quick questions and intros.',lb:'DMs open',view:()=>`<h3>Telegram</h3><div class="bd"><p>Message @notlikeryo for quick questions and intros.</p></div><div class="chipr"><a class="btn btn-w" style="height:38px;font-size:13.5px" href="https://t.me/notlikeryo" target="_blank" rel="noopener">Open Telegram</a></div>`}]}];
+ {k:'writing',n:'Writing',items:WRITING.map(w=>({t:w.t,meta:'X post',p:w.d,lb:w.k.split(' · ')[1],view:()=>`<div class="vh"><img src="a/ryo.webp?v=3" alt=""><div><b>RYO</b><span>${esc(w.k)}</span></div><div class="act"><button data-tw="${w.id}">Read here</button><a href="https://x.com/notlikeryo_/status/${w.id}" target="_blank" rel="noopener">X ↗</a></div></div><div class="vcov"><img src="a/${w.img}.webp" alt=""></div><h3>${esc(w.t)}</h3><div class="bd"><p>${esc(w.d)}</p>${w.body.map(b=>`<p>${esc(b)}</p>`).join('')}</div><div class="chipr">${w.tags.map(t=>`<span>${t}</span>`).join('')}</div>`}))},
+ {k:'experience',n:'Experience',items:XP.map(x=>({t:x.t,meta:x.r,p:x.d,lb:x.r,view:()=>`<div class="vh"><img src="a/ryo.webp?v=3" alt=""><div><b>${esc(x.t)}</b><span>${esc(x.r)}</span></div>${x.posts?`<div class="act"><button data-tw="${x.posts[0].id}">Read here</button></div>`:''}</div>${x.posts?`<div class="vcov"><img src="a/${x.posts[x.posts[0].art?1:0].img}.webp" alt=""></div>`:''}<h3>${esc(x.r)}</h3><div class="bd"><p>${esc(x.d)}</p></div><div class="chipr"><span>${x.r.includes('Growth')?'Growth':x.r.includes('Content')?'Content':'Community'}</span><span>Coordination</span></div>`}))},
+ {k:'services',n:'Services',items:SVC.map(s=>({t:s[0],meta:'Service',p:s[3]||'Part of how I help Web3 teams go from idea to execution.',lb:'Available',view:()=>`<div class="vh"><img src="a/ryo.webp?v=3" alt=""><div><b>${esc(s[0])}</b><span>What I do</span></div><div class="act"><a href="#contact">Hire for this</a></div></div><h3>${esc(s[0])}</h3><div class="bd"><p>${esc(s[3]||'Part of how I help Web3 teams go from idea to execution: content with context, execution with structure.')}</p></div>`}))},
+ {k:'feedback',n:'Feedback',items:[{t:'Sebro · Toby Network',meta:'13 Mar 2025',p:'Great job managing the community, keep it up!',lb:'Client note',view:()=>`<div class="vh"><img src="a/ryo.webp?v=3" alt=""><div><b>Sebro · Toby Network</b><span>Client note</span></div></div><h3>“Great job managing the community, keep it up!”</h3><div class="fb"><img src="a/feedback.webp" alt="Discord message from Sebro"></div>`}]},
+ {k:'contact',n:'Contact',items:[{t:'Email',meta:'Best for briefs',p:'notlikeshinaayo@gmail.com',lb:'Open for work',view:()=>`<div class="vh"><img src="a/ryo.webp?v=3" alt=""><div><b>Contact RYO</b><span>Open for work</span></div></div><h3>Let's build something worth talking about.</h3><div class="bd"><p>Email: notlikeshinaayo@gmail.com</p><p>Telegram: @notlikeryo</p><p>X: @notlikeryo_</p></div><div class="chipr"><a class="btn btn-w" style="height:38px;font-size:13.5px" href="mailto:notlikeshinaayo@gmail.com">Send an email</a></div>`},{t:'Telegram',meta:'@notlikeryo',p:'Quick questions and intros.',lb:'DMs open',view:()=>`<h3>Telegram</h3><div class="bd"><p>Message @notlikeryo for quick questions and intros.</p></div><div class="chipr"><a class="btn btn-w" style="height:38px;font-size:13.5px" href="https://t.me/notlikeryo" target="_blank" rel="noopener">Open Telegram</a></div>`}]}];
 let gi=0,ii=0,auto=true;
 const side=$('#side');
 GROUPS.forEach((g,i)=>{const b=document.createElement('button');b.innerHTML=`${g.n}<em>${g.items.length}</em>`;b.onclick=()=>{auto=false;setG(i)};side.append(b)});
